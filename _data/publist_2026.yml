@@ -1,3 +1,15 @@
+- title: "DualVLA: Building a Generalizable Embodied Agent via Partial Decoupling of Reasoning and Action"
+  authors: Zhen Fang<sup>*</sup>, Zhuoyang Liu<sup>*</sup>, Jiaming Liu, Hao Chen, Yu Zeng, Shiting Huang, Zehui Chen, Lin Chen, Shanghang Zhang, Feng Zhao
+  venue: "The 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027)"
+  link:
+    url: https://arxiv.org/abs/2511.22134
+    display: \[Paper\]
+  code:
+    url:
+    display: \[Code\]
+  highlight: 0
+  year: 2026
+
 - title: "Not only where, But when: Temporal Scheduling for RLVR"
   authors: Jinghao Zhang, Ruilin Li, Feng Zhao, Jiaqi Wang
   venue: "The 40th Conference on Neural Information Processing Systems (NeurIPS, 2026)"
