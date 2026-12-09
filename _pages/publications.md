@@ -10,6 +10,20 @@ permalink: /publications/
 ## Publications
 
 Papers by BIVLab members (Starting 2021)
+### 2027
+
+<h4 style='color: #148F77'>[Conference]</h4>
+
+{% for publi in site.data.publist_2027 %}
+
+  <b>{{ publi.title }}</b> <br />
+  {{ publi.authors }} <br />
+  <em>{{ publi.venue }}</em> <br />
+  <a href="{{ publi.link.url }}">{{ publi.link.display }}</a>
+  <a href="{{ publi.code.url }}">{{ publi.code.display }}</a>
+
+{% endfor %}
+
 ### 2026
 
 <h4 style='color: #148F77'>[Journal]</h4>
